@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f931a753-f2f6-415f-b8f6-9325c20b89c9" name="Changes" comment="First initia" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="4" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0017360208616535" />
+      <entry key="MS500" value="1.2804858701326212" />
+      <entry key="S2" value="1.7277425144526999" />
+      <entry key="S5" value="1.8806251791322302" />
+      <entry key="S10" value="1.9384172756947478" />
+      <entry key="S30" value="1.9994780950550184" />
+      <entry key="S60" value="2.240204656289874" />
+      <entry key="M2" value="3.3540514905986325" />
+      <entry key="M5" value="17.390374952546868" />
+      <entry key="M10" value="55.00114345570273" />
+      <entry key="M15" value="91.31091376538264" />
+      <entry key="M30" value="170.46822249791157" />
+      <entry key="H1" value="252.42138635561878" />
+      <entry key="H2" value="325.7579545272205" />
+      <entry key="H4" value="383.4643395087448" />
+      <entry key="D1" value="557.9700342501498" />
+      <entry key="W1" value="870.4853900987134" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="6.127422587243551E-131" />
+      <entry key="S5" value="9.525692289461206E-53" />
+      <entry key="S10" value="1.3882631650760917E-26" />
+      <entry key="S30" value="5.9562040188765596E-9" />
+      <entry key="S60" value="1.893329475470748E-4" />
+      <entry key="M2" value="0.03863127399421211" />
+      <entry key="M5" value="1.1472554700196416" />
+      <entry key="M10" value="4.241168226541794" />
+      <entry key="M15" value="7.24894129927281" />
+      <entry key="M30" value="13.988503679131131" />
+      <entry key="H1" value="21.278096848027324" />
+      <entry key="H2" value="28.21856763166606" />
+      <entry key="H4" value="33.97874225068248" />
+      <entry key="D1" value="45.20851226040972" />
+      <entry key="W1" value="56.526380426482014" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9879329985622969" />
+      <entry key="MS500" value="1.2765530358701243" />
+      <entry key="S2" value="1.7262933516506076" />
+      <entry key="S5" value="1.879981793123935" />
+      <entry key="S10" value="1.9380835375522647" />
+      <entry key="S30" value="1.9993611571063332" />
+      <entry key="S60" value="2.2402978380155014" />
+      <entry key="M2" value="3.3909421531131625" />
+      <entry key="M5" value="18.518850134354622" />
+      <entry key="M10" value="59.20759987360391" />
+      <entry key="M15" value="98.52089623298176" />
+      <entry key="M30" value="184.4204141139835" />
+      <entry key="H1" value="273.6726013954861" />
+      <entry key="H2" value="353.9591175195003" />
+      <entry key="H4" value="417.4328085901279" />
+      <entry key="D1" value="603.1761361362198" />
+      <entry key="W1" value="927.0112579517144" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="showPreview" value="true" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MrJYis5tYdaLvp1XWaDynSlWZL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Untitled.executor": "Run",
+    "Python.lab3.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/jenish/Documents/Python",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.chatbot">
+    <configuration name="Untitled" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~/PycharmProjects/PyCharmHome/.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Untitled.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="lab3" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~/Documents/.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/lab3.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Python.chatbot" />
+      <item itemvalue="Python.Untitled" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f931a753-f2f6-415f-b8f6-9325c20b89c9" name="Changes" comment="" />
+      <created>1796102802822</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796102802822</updated>
+      <workItem from="1796102803848" duration="3763000" />
+      <workItem from="1796131674625" duration="146000" />
+      <workItem from="1796706600546" duration="6078000" />
+      <workItem from="1796734313588" duration="913000" />
+      <workItem from="1796740988426" duration="568000" />
+      <workItem from="1796951522993" duration="9586000" />
+      <workItem from="1797266572211" duration="54000" />
+      <workItem from="1797266630569" duration="3079000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="NONE" type="python-line">
+          <url>file://$PROJECT_DIR$/chatbot.py</url>
+          <line>6</line>
+          <log-expression expression="from idlelib.squeezer import count_lines_with_wrapping&#10;&#10;from openai import OpenAI&#10;from torchgen import model&#10;&#10;client=OpenAI(&#10;    base_url=&quot;http://localhost:11434/v1&quot;,&#10;    api_key=&quot;ollama&quot;,&#10;)&#10;messages=[{&#10;    &quot;role&quot;:&quot;system&quot;,&#10;    &quot;content&quot;:&quot;You are a helpful assistant and keep your answers short&quot;,&#10;}]&#10;while True:&#10;    user_input=input(&quot;You:&quot;)&#10;    if user_input.lower()==&quot;quit&quot;:&#10;        break&#10;    messages.append({&#10;        &quot;role&quot;:&quot;user&quot;,&#10;        &quot;content&quot;:user_input,&#10;    })&#10;    response=client.chat.completions.create(&#10;        model=&quot;llama3.1:8b&quot;,&#10;        messages=messages,&#10;    )&#10;    reply=response.choices[0].message.content&#10;    messages.append(&#10;        {&#10;            &quot;role&quot;:&quot;assistant&quot;,&#10;            &quot;content&quot;:reply,&#10;        }&#10;    )&#10;    print(&quot;Bot:&quot;,reply)" language="Python" />
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Python$lab3.coverage" NAME="lab3 Coverage Results" MODIFIED="1797269480928" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python$Untitled.coverage" NAME="Untitled Coverage Results" MODIFIED="1796707053294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
